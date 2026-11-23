@@ -1,0 +1,18 @@
+{
+  "week": "2026-W47",
+  "period": {
+    "start": "2026-11-16",
+    "end": "2026-11-22"
+  },
+  "source_files": [
+    "conversation_history.txt",
+    "raw_memories.md",
+    "rollout_summaries",
+    "session_index.jsonl"
+  ],
+  "event_count": 35,
+  "content_sha256": {
+    "weekly.md": "c112ba792fd6f9287590c1b3b85c75a888a07331569311722557173182df151f",
+    "memory.md": "4b2bf2d1489bc960771276614b1406310b56175a724fb409dfed3ab7a2780b4a"
+  }
+}
